@@ -36,43 +36,46 @@ footer{color:var(--muted);font-size:14px;padding:26px 0 44px;text-align:center}
 <nav><a href="index.html">Home</a><a class="active" href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></nav>
 </div></header>
 <main><div class="wrap"><div class="card">
-<p class="meta">Last updated: 12 December 2026 · Applies to Hisora for Android (<code>com.hisora.app</code>), version 1.1.0 · Developer: Md Ayub Mondol</p>
+<p class="meta">Last updated: 12 December 2026 · Applies to Hisora for Android (<code>com.hisora.app</code>), version 1.1.1 · Developer: Md Ayub Mondol</p>
 
-<div class="callout"><strong>The short version:</strong> Hisora is offline-first. Your transactions, balances, budgets and notes are stored only on your device. In this build, Hisora does not collect, transmit, sell or share your personal or financial data, and no account is required to use the app.</div>
+<div class="callout"><strong>The short version:</strong> Hisora is offline-first. Your transactions, balances, budgets and notes are stored only on your device and are never sold or shared. No account is required. If you choose Google Sign-In, Firebase Authentication processes your name, email and profile photo. The app shows ads via Unity Ads, which collects your advertising ID, approximate location and app-interaction data for advertising and measurement.</div>
 
 <h2>1. Your money data stays on your device</h2>
 <p>Hisora stores your transactions, amounts, balances, debts, budgets, categories, notes and accounts <strong>on your device only</strong>, in a local database (SQLite via sqflite). We do not receive, store or see any of it. There is no cloud sync in this build, and no account is required — the app works fully as a guest.</p>
 
-<h2>2. No account, no sign-in data</h2>
-<p>Google Sign-In code is present in the app, but Firebase is <strong>not configured</strong> in this build, so sign-in is inactive and no name, email address or profile information is collected. You can use every feature without an account.</p>
+<h2>2. Optional Google Sign-In (Firebase)</h2>
+<p>No account is required — every feature works as a guest. If you choose <strong>Continue with Google</strong>, sign-in is handled by Google and Firebase Authentication (project <code>hisora-dd6cd</code>). Firebase receives your name, email address, profile photo and a Firebase user ID, used only to identify your account in the app. Your financial entries still stay on your device; they are not uploaded to Firebase. You can sign out anytime in Settings, and request account deletion by emailing us (Section 10).</p>
 
 <h2>3. No SMS permission — Smart Import is manual</h2>
 <p>Hisora does <strong>not</strong> request SMS permission and never reads your messages. Smart Import works only with text <strong>you choose to paste</strong> into the app (for example, a bank SMS you copy yourself). That pasted text is parsed <strong>on your device</strong> and is never transmitted anywhere.</p>
 <p>Hisora never asks for bank credentials, never connects to your bank, and never reads your bank account. Entries are added manually, pasted by you, or imported from a file you choose.</p>
 
-<h2>4. Analytics, crash reporting, push and ads are off in this build</h2>
-<p>This build contains code and library dependencies for Firebase Analytics, Firebase Crashlytics, Firebase Cloud Messaging and Unity Ads, but none of them are active:</p>
+<h2>4. Ads (Unity Ads) and Firebase services</h2>
+<p>Hisora is free and supported by ads served by <strong>Unity Ads</strong> (Unity Technologies). To serve, cap, measure and prevent fraud in ads, Unity Ads collects and shares with its advertising partners:</p>
 <ul>
-<li><strong>Firebase is not configured</strong> (no configuration file is included), so analytics, crash reporting and cloud messaging collect and send nothing.</li>
-<li><strong>Unity Ads identifiers are empty</strong>, so ads are off and no advertising identifier or ad-interaction data is collected.</li>
+<li><strong>Device and advertising identifiers</strong> — including your Android Advertising ID;</li>
+<li><strong>Approximate location</strong> (derived from IP address, not GPS);</li>
+<li><strong>App interactions</strong> — ad views, clicks and in-app events related to ads;</li>
+<li>Device information such as model, OS version and IP address.</li>
 </ul>
-<p>If a future version enables any of these services, this policy — and the app's Google Play Data safety declaration — will be updated before or at that release, describing what is collected and why, and consent will be requested where required.</p>
+<p>This data is used for advertising, ad measurement and fraud prevention, as described in the <a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a>. You can reset or delete your Advertising ID, or opt out of ads personalisation, in Android Settings → Privacy → Ads. Your financial data (transactions, balances, budgets) is <strong>never</strong> shared with Unity or any advertiser.</p>
+<p>Firebase services (Authentication, Analytics, Crashlytics, Cloud Messaging) may collect app-interaction, crash and device data to operate sign-in, understand feature use and fix crashes, per the <a href="https://firebase.google.com/support/privacy">Firebase Privacy documentation</a>. Consent is requested where required by law.</p>
 
 <h2>5. Notifications are local</h2>
-<p>Reminders are generated locally on your device. No push-notification token is created or sent in this build. You can turn notifications off in the app or in your device settings.</p>
+<p>Reminders are generated locally on your device. If push notifications are enabled, Firebase Cloud Messaging creates a device token used only to deliver notifications. You can turn notifications off in the app or in your device settings.</p>
 
 <h2>6. Data sharing and sale</h2>
-<p>We do not sell your data. Because your financial data never leaves your device in this build, it is not shared with any third party. If you export a CSV or backup file, that file is created on your device and goes only where you choose to send or save it.</p>
+<p>We do not sell your data. Your financial data never leaves your device and is not shared with any third party. Data is shared only as described above: with Unity Ads and its advertising partners for advertising/measurement, and with Google/Firebase for sign-in, analytics, crash reporting and notifications. If you export a CSV or backup file, that file is created on your device and goes only where you choose to send or save it.</p>
 
 <h2>7. Deleting your data</h2>
 <ul>
 <li>In the app: use <strong>Clear all data</strong> in Settings to delete your transactions, budgets and settings from the device.</li>
 <li>Clearing the app's storage in Android Settings, or uninstalling the app, deletes the local database.</li>
-<li>There is no server-side account or synced copy to delete in this build.</li>
+<li>If you signed in with Google, email us (Section 10) to delete your Firebase account; your on-device data is deleted as above. There is no synced copy of your financial data.</li>
 </ul>
 
 <h2>8. Children</h2>
-<p>Hisora is a general personal-finance utility and is not directed at children under 13. We do not knowingly collect personal data from children; in this build, we collect no personal data from anyone.</p>
+<p>Hisora is a general personal-finance utility, is not directed at children under 13, and is intended for users aged 18 and over. We do not knowingly collect personal data from children.</p>
 
 <h2>9. Changes to this policy</h2>
 <p>If this policy changes, the new version will be published on this page with a new "last updated" date. Continued use of the app after a change means you accept the updated policy.</p>
