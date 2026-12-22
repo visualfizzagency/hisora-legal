@@ -37,9 +37,9 @@ footer{color:var(--muted);font-size:14px;padding:26px 0 44px;text-align:center}
 <nav><a href="index.html">Home</a><a class="active" href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></nav>
 </div></header>
 <main><div class="wrap"><div class="card">
-<p class="meta">Last updated: 12 December 2026 · Applies to Hisora for Android (<code>com.hisora.app</code>), version 1.1.1 · Developer: Md Ayub Mondol</p>
+<p class="meta">Last updated: 22 December 2026 · Applies to Hisora for Android (<code>com.hisora.app</code>), version 1.1.6 · Developer: Md Ayub Mondol</p>
 
-<div class="callout"><strong>The short version:</strong> Hisora is offline-first. Your transactions, balances, budgets and notes are stored only on your device and are never sold or shared. No account is required. If you choose Google Sign-In, Firebase Authentication processes your name, email and profile photo. The app shows ads via Unity Ads, which collects your advertising ID, approximate location and app-interaction data for advertising and measurement.</div>
+<div class="callout"><strong>The short version:</strong> Hisora is offline-first. Your transactions, balances, budgets and notes are stored only on your device and are never sold or shared. No account is required. If you choose Google Sign-In, Firebase Authentication processes your name, email and profile photo. The app shows ads via Unity Ads and InMobi, which collect your advertising ID, approximate location and app-interaction data for advertising and measurement.</div>
 
 <h2>1. Your money data stays on your device</h2>
 <p>Hisora stores your transactions, amounts, balances, debts, budgets, categories, notes and accounts <strong>on your device only</strong>, in a local database (SQLite via sqflite). We do not receive, store or see any of it. There is no cloud sync in this build, and no account is required — the app works fully as a guest.</p>
@@ -51,22 +51,22 @@ footer{color:var(--muted);font-size:14px;padding:26px 0 44px;text-align:center}
 <p>Hisora does <strong>not</strong> request SMS permission and never reads your messages. Smart Import works only with text <strong>you choose to paste</strong> into the app (for example, a bank SMS you copy yourself). That pasted text is parsed <strong>on your device</strong> and is never transmitted anywhere.</p>
 <p>Hisora never asks for bank credentials, never connects to your bank, and never reads your bank account. Entries are added manually, pasted by you, or imported from a file you choose.</p>
 
-<h2>4. Ads (Unity Ads) and Firebase services</h2>
-<p>Hisora is free and supported by ads served by <strong>Unity Ads</strong> (Unity Technologies). To serve, cap, measure and prevent fraud in ads, Unity Ads collects and shares with its advertising partners:</p>
+<h2>4. Ads (Unity Ads + InMobi) and Firebase services</h2>
+<p>Hisora is free and supported by ads served by <strong>Unity Ads</strong> (Unity Technologies) and <strong>InMobi</strong> (InMobi Pte. Ltd.), in a waterfall (Unity first, InMobi when Unity has no ad). To serve, cap, measure and prevent fraud in ads, these ad networks collect and share with their advertising partners:</p>
 <ul>
 <li><strong>Device and advertising identifiers</strong> — including your Android Advertising ID;</li>
 <li><strong>Approximate location</strong> (derived from IP address, not GPS);</li>
 <li><strong>App interactions</strong> — ad views, clicks and in-app events related to ads;</li>
 <li>Device information such as model, OS version and IP address.</li>
 </ul>
-<p>This data is used for advertising, ad measurement and fraud prevention, as described in the <a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a>. You can reset or delete your Advertising ID, or opt out of ads personalisation, in Android Settings → Privacy → Ads. Your financial data (transactions, balances, budgets) is <strong>never</strong> shared with Unity or any advertiser.</p>
+<p>This data is used for advertising, ad measurement and fraud prevention, as described in the <a href="https://unity.com/legal/privacy-policy">Unity Privacy Policy</a> and the <a href="https://www.inmobi.com/privacy-policy">InMobi Privacy Policy</a>. Where required by law, consent for personalised ads is requested before ad requests are made. You can reset or delete your Advertising ID, or opt out of ads personalisation, in Android Settings → Privacy → Ads. Your financial data (transactions, balances, budgets) is <strong>never</strong> shared with Unity, InMobi or any advertiser.</p>
 <p>Firebase services (Authentication, Analytics, Crashlytics, Cloud Messaging) may collect app-interaction, crash and device data to operate sign-in, understand feature use and fix crashes, per the <a href="https://firebase.google.com/support/privacy">Firebase Privacy documentation</a>. Consent is requested where required by law.</p>
 
 <h2>5. Notifications are local</h2>
 <p>Reminders are generated locally on your device. If push notifications are enabled, Firebase Cloud Messaging creates a device token used only to deliver notifications. You can turn notifications off in the app or in your device settings.</p>
 
 <h2>6. Data sharing and sale</h2>
-<p>We do not sell your data. Your financial data never leaves your device and is not shared with any third party. Data is shared only as described above: with Unity Ads and its advertising partners for advertising/measurement, and with Google/Firebase for sign-in, analytics, crash reporting and notifications. If you export a CSV or backup file, that file is created on your device and goes only where you choose to send or save it.</p>
+<p>We do not sell your data. Your financial data never leaves your device and is not shared with any third party. Data is shared only as described above: with Unity Ads, InMobi and their advertising partners for advertising/measurement, and with Google/Firebase for sign-in, analytics, crash reporting and notifications. If you export a CSV or backup file, that file is created on your device and goes only where you choose to send or save it.</p>
 
 <h2>7. Deleting your data</h2>
 <ul>
